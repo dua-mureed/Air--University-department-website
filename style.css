@@ -1,0 +1,442 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #263445;
+    background-color: #ffffff;
+    line-height: 1.7;
+}
+
+section {
+    padding: 75px 0;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    background-color: #102b46;
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    font-size: 22px;
+    color: white !important;
+}
+
+.brand-icon {
+    background-color: #36a9e1;
+    padding: 8px;
+    border-radius: 8px;
+    margin-right: 7px;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #42b5ed !important;
+}
+
+
+/* HERO SECTION */
+
+.hero-section {
+    background-color: #eef6fc;
+    padding: 85px 0;
+}
+
+.welcome-text {
+    color: #1689c7;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.hero-section h1 {
+    font-size: 48px;
+    font-weight: 800;
+    color: #102b46;
+    margin: 20px 0;
+}
+
+.hero-section h1 span {
+    color: #168fce;
+}
+
+.hero-section p {
+    font-size: 17px;
+    color: #5b6b7b;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 450px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+
+/* BUTTONS */
+
+.main-btn {
+    background-color: #168fce;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.main-btn:hover {
+    background-color: #102b46;
+    color: white;
+}
+
+.secondary-btn {
+    border: 2px solid #168fce;
+    color: #168fce;
+    padding: 10px 22px;
+    margin-left: 8px;
+}
+
+.secondary-btn:hover {
+    background-color: #168fce;
+    color: white;
+}
+
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    color: #102b46;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.section-heading p {
+    color: #718096;
+}
+
+
+/* CAROUSEL */
+
+.carousel-section {
+    background-color: white;
+}
+
+.carousel-inner img {
+    height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.carousel-caption {
+    background: rgba(10, 30, 50, 0.75);
+    border-radius: 10px;
+    padding: 15px;
+    bottom: 35px;
+}
+
+
+/* ABOUT SECTION */
+
+.about-section {
+    background-color: #f3f8fc;
+}
+
+.about-image {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.small-heading {
+    color: #168fce;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.about-section h2 {
+    font-size: 34px;
+    color: #102b46;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+
+/* PROGRAM CARDS */
+
+.program-section {
+    background-color: white;
+}
+
+.program-card {
+    background-color: #f4f8fc;
+    padding: 30px;
+    border-radius: 12px;
+    height: 100%;
+    border-bottom: 4px solid #168fce;
+    transition: 0.3s;
+}
+
+.program-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.10);
+}
+
+.card-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.program-card h4 {
+    color: #102b46;
+    font-weight: bold;
+}
+
+.program-card p {
+    color: #64748b;
+}
+
+.program-card a {
+    color: #168fce;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* FACULTY */
+
+.faculty-section {
+    background-color: #f3f8fc;
+}
+
+.faculty-card {
+    background-color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.faculty-card:hover {
+    transform: translateY(-6px);
+}
+
+.faculty-card img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 18px;
+}
+
+.faculty-card h4 {
+    color: #102b46;
+    font-weight: bold;
+}
+
+.faculty-card p {
+    color: #168fce;
+}
+
+
+/* EVENTS */
+
+.events-section {
+    background-color: white;
+}
+
+.event-card {
+    padding: 28px;
+    background-color: #f3f8fc;
+    border-radius: 10px;
+    height: 100%;
+    border-left: 4px solid #168fce;
+    transition: 0.3s;
+}
+
+.event-card:hover {
+    background-color: #e5f3fc;
+    transform: translateY(-5px);
+}
+
+.event-date {
+    display: inline-block;
+    color: #168fce;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.event-card h4 {
+    color: #102b46;
+    font-weight: bold;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background-color: #102b46;
+    color: white;
+    padding: 55px 0 15px;
+}
+
+.footer h3,
+.footer h5 {
+    color: #42b5ed;
+    margin-bottom: 18px;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer ul li {
+    margin-bottom: 8px;
+}
+
+.footer a {
+    color: #dce8f2;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #42b5ed;
+}
+
+.footer hr {
+    border-color: #718096;
+}
+
+.copyright {
+    text-align: center;
+    font-size: 14px;
+    padding-top: 10px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        text-align: center;
+        padding: 55px 0;
+    }
+
+    .hero-section h1 {
+        font-size: 34px;
+    }
+
+    .hero-image {
+        margin-top: 35px;
+        height: 240px;
+    }
+
+    .carousel-inner img {
+        height: 260px;
+    }
+
+    .carousel-caption {
+        bottom: 10px;
+        padding: 8px;
+    }
+
+    .carousel-caption h3 {
+        font-size: 18px;
+    }
+
+    .carousel-caption p {
+        font-size: 12px;
+    }
+
+    .about-section h2 {
+        font-size: 27px;
+        margin-top: 25px;
+    }
+
+    .secondary-btn {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+}
+/* FACULTY PAGE */
+
+.faculty-header {
+    background: linear-gradient(120deg, #102b50, #2874a6);
+    color: white;
+    padding: 65px 20px;
+}
+
+.faculty-header h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.faculty-header p {
+    font-size: 18px;
+}
+
+.search-box {
+    max-width: 600px;
+    margin: auto;
+    padding: 13px;
+    border-radius: 8px;
+}
+
+.teacher-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+    height: 100%;
+}
+
+.teacher-card:hover {
+    transform: translateY(-7px);
+}
+
+.teacher-img {
+    height: 170px;
+    object-fit: contain;
+    background: #edf2f7;
+    padding: 15px;
+}
+
+.teacher-card h5 {
+    font-weight: bold;
+    color: #17365D;
+}
+
+.teacher-card p {
+    color: #555;
+}
+
+footer {
+    margin-top: 40px;
+}
